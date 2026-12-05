@@ -10,12 +10,12 @@ function c = get_constants()
         consts.MIN_HEIGHT = 100;
         consts.MAX_HEIGHT = 160;
         consts.LOAD_FACTOR = 400; % weight of first
-        consts.LOAD_TYPE = 0; % 0,1,2
+        consts.LOAD_TYPE = 2; % 0,1,2
         consts.GLUE_TAB_breadth = 4.5;
         consts.E = 4000;
         consts.mu = 0.2;
         consts.PANEL_LENGTH = 220;
-        consts.WEB_DIST = 60;
+        consts.WEB_DIST = 80;
     end
     c = consts;
 end
